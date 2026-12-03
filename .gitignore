@@ -1,0 +1,35 @@
+
+# Build artifacts
+build_classes/
+target/
+.bsp/
+.scala-build/
+*.class
+*.jar
+
+# generated outputs
+output.txt
+spark_logs.txt
+*.log
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# LaTeX report and build artifacts
+main.tex
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+*.synctex.gz
+*.pdf
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
