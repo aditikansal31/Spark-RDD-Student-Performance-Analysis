@@ -26,7 +26,6 @@ main.tex
 *.out
 *.toc
 *.synctex.gz
-*.pdf
 
 # OS & Editor files
 .DS_Store
